@@ -1,1 +1,1 @@
-# [Informe de diagnóstico]()
+* [Informe de diagnóstico]()
