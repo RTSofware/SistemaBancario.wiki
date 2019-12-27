@@ -1,13 +1,11 @@
 # Wiki del proyecto de Sistema Bancario
 
-## Situación inicial
-
 ## Testing
-* [Plan de pruebas]()
-* [Apéndice de pruebas]()
-* [Resultado de pruebas]()
+* [Plan de pruebas](https://rtsofware.github.io/sistemaBancario/Pruebas.pdf)
+* [Apéndice de pruebas](https://rtsofware.github.io/sistemaBancario/Apendice.pdf)
+* [Resultado de pruebas](https://rtsofware.github.io/sistemaBancario/original/site/project-reports.html)
 
 ## Mantenimiento
-* [Plan de mantenimiento]()
-* [Resultado de mantenimiento]()
+* [Plan de mantenimiento](https://rtsofware.github.io/sistemaBancario/Mantenimiento.pdf)
+* [Resultado de mantenimiento](https://rtsofware.github.io/sistemaBancario/final/site/project-reports.html)
 
