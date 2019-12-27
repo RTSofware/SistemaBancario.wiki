@@ -7,5 +7,6 @@
 
 ## Mantenimiento
 * [Plan de mantenimiento](https://rtsofware.github.io/sistemaBancario/Mantenimiento.pdf)
+* [Bugs corregidos](https://rtsofware.github.io/sistemaBancario/Bugs%20corregidos.pdf)
 * [Resultado de mantenimiento](https://rtsofware.github.io/sistemaBancario/final/site/project-reports.html)
 
